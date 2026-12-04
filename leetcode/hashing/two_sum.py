@@ -37,8 +37,14 @@ def two_sum_brute_force(nums: list[int], target: int) -> list[int]:
 
 
 def two_sum_hash_map(nums: list[int], target: int) -> list[int]:
-    
-    return []
+    seen = {}
+    for i in range(len(nums)):
+        need = target - nums[i]
+        if need in seen:
+            return [i,seen[need]]
+        seen[nums[i]]=i
+
+    return 
 
 
 # 新增解法时：
