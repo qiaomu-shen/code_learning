@@ -1,0 +1,13 @@
+[project]
+name = "robot-homework"
+version = "0.1.0"
+description = "Python environment for robotics homework notebooks"
+requires-python = ">=3.11,<3.12"
+dependencies = [
+    "ipykernel",
+    "matplotlib",
+    "numpy",
+    "scipy",
+    "torch",
+    "torchvision",
+]
